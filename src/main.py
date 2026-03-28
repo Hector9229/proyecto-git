@@ -11,3 +11,6 @@ print("Funcionalidad de Perfil implementada")
 
 # Nueva funcionalidad: Pagos
 print("Funcionalidad de Pagos implementada")
+
+# Nueva funcionalidad: Notificaciones
+print("Funcionalidad de Notificaciones implementada")
