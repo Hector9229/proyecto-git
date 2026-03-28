@@ -8,3 +8,6 @@ print("Funcionalidad de Registro implementada")
 
 # Nueva funcionalidad: Perfil
 print("Funcionalidad de Perfil implementada")
+
+# Nueva funcionalidad: Pagos
+print("Funcionalidad de Pagos implementada")
